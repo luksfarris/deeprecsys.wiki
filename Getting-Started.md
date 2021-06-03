@@ -43,7 +43,7 @@ cd notebooks
 jupyter notebook
 ```
 
-Checkout the [getting_started notebook](https://github.com/luksfarris/pydeeprecsys/blob/master/notebooks/getting_started.ipynb) for an overview of the environment and the behavior of a random agent.
+Checkout the [getting_started notebook](https://github.com/luksfarris/pydeeprecsys/blob/master/notebooks/getting_started.ipynb) ([nbviewer link](https://nbviewer.jupyter.org/github/luksfarris/pydeeprecsys/blob/master/notebooks/getting_started.ipynb)) for an overview of the environment and the behavior of a random agent.
 
 # Optional Steps
 
