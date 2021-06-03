@@ -39,7 +39,9 @@ You should now see the following CSV files in the `/output` folder: `movies.csv`
 
 Checkout the (TODO) notebook for an overview of the environment and the behavior of a random agent.
 
-# Running Unit Tests
+# Optional Steps
+
+### Running Unit Tests
 
 This project uses `pytest` and `coverage`.
 
@@ -52,7 +54,7 @@ poetry run coverage html -d html/coverage
 
 The coverage report can be located at `html/coverage/index.html`.
 
-# Generate Docs
+### Generate Docs
 
 ```shell
 # from project root
