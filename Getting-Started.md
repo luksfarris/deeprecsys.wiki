@@ -60,7 +60,7 @@ poetry run coverage html -d html/coverage
 
 The coverage report can be located at `html/coverage/index.html`.
 
-### Generate Docs
+### Generating Docs
 
 ```shell
 # from project root
