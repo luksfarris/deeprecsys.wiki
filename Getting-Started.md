@@ -37,7 +37,13 @@ python -m mlfairnessgym.environments.recommenders.download_movielens
 
 You should now see the following CSV files in the `/output` folder: `movies.csv`, `ratings.csv`, and `users.csv`.
 
-Checkout the (TODO) notebook for an overview of the environment and the behavior of a random agent.
+You can now start a notebook server by running: 
+```shell
+cd notebooks
+jupyter notebook
+```
+
+Checkout the `getting_started` notebook for an overview of the environment and the behavior of a random agent.
 
 # Optional Steps
 
