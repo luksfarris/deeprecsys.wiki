@@ -9,8 +9,8 @@ Other platforms such as Windows, OSX, and Google Colab may work, but not without
 1) Checkout the project with git
 
 ```shell
-git clone https://github.com/luksfarris/pydeeprecsys.git pydeeprecsys
-cd pydeeprecsys
+git clone https://github.com/luksfarris/deeprecsys.git deeprecsys
+cd deeprecsys
 ``` 
 
 2) Create a virtual envirnoment and install python requirements
@@ -43,7 +43,7 @@ cd notebooks
 jupyter notebook
 ```
 
-Checkout the [getting_started notebook](https://github.com/luksfarris/pydeeprecsys/blob/master/notebooks/getting_started.ipynb) ([nbviewer link](https://nbviewer.jupyter.org/github/luksfarris/pydeeprecsys/blob/master/notebooks/getting_started.ipynb)) for an overview of the environment and the behavior of a random agent.
+Checkout the [getting_started notebook](https://github.com/luksfarris/deeprecsys/blob/master/notebooks/getting_started.ipynb) ([nbviewer link](https://nbviewer.jupyter.org/github/luksfarris/deeprecsys/blob/master/notebooks/getting_started.ipynb)) for an overview of the environment and the behavior of a random agent.
 
 # Optional Steps
 
@@ -64,7 +64,7 @@ The coverage report can be located at `html/coverage/index.html`.
 
 ```shell
 # from project root
-poetry run pdoc --html --force pydeeprecsys
+poetry run pdoc --html --force deeprecsys -o docs/api
 ```
 
-Some errors may be raised, but feel free to ignore them. The technical documentation for the project can be found in `html/pydeeprecsys/index.html`. 
+Some errors may be raised, but feel free to ignore them. The technical documentation for the project can be found in `docs/api/deeprecsys/index.html`. 
